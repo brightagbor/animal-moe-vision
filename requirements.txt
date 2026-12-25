@@ -1,0 +1,50 @@
+
+# Animal MoE Vision - Dependencies
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Numerical Computing
+numpy
+scipy
+pandas
+scikit-learn
+
+# Computer Vision and Image Processing
+opencv-python
+Pillow
+albumentations
+timm
+
+# Object Detection and Segmentation
+ultralytics
+segmentation-models-pytorch
+torchmetrics
+
+# Explainable AI
+grad-cam
+captum
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Experiment Tracking
+tensorboard
+wandb
+
+# Configuration and Utilities
+PyYAML
+python-dotenv
+tqdm
+joblib
+
+# Dataset and Model Management
+huggingface-hub
+kagglehub
+
+# Evaluation and Reporting
+tabulate
